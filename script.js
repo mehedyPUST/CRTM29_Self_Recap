@@ -50,4 +50,4 @@ async function loadPlants() {
     console.log(data);
 
 }
-loadPlants();
+loadPlants();              
